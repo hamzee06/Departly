@@ -1,0 +1,16 @@
+node_modules
+.env
+.next
+dist
+coverage
+.pgdata
+test-results
+playwright-report
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.vscode/
+.DS_Store
+Thumbs.db

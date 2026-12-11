@@ -1,0 +1,103 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # CI-only throwaway credentials for the service container below. Real secrets never belong in this file.
+  DATABASE_OWNER_URL: postgres://leaveby_owner:ci_owner_pw@localhost:5432/leaveby
+  DATABASE_APP_URL: postgres://leaveby_app:ci_app_pw@localhost:5432/leaveby
+  APP_URL: http://localhost:3101
+  INTEGRATION_ENCRYPTION_KEY: 00000000a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4a1b2c3d4
+  NEXT_TELEMETRY_DISABLED: "1"
+
+jobs:
+  checks:
+    name: Static checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version-file: .nvmrc, cache: npm }
+      - run: npm ci
+      - name: Secret scan
+        run: node scripts/secret-scan.mjs
+      - name: Dependency audit (fails on high or critical)
+        run: npm audit --audit-level=high
+      - name: Typecheck
+        run: npx tsc --noEmit
+      - name: Production build
+        run: npm run build
+
+  tests:
+    name: Unit + integration + browser tests (PostgreSQL 16)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: leaveby_owner
+          POSTGRES_PASSWORD: ci_owner_pw
+          POSTGRES_DB: leaveby
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U leaveby_owner -d leaveby"
+          --health-interval 2s --health-timeout 3s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version-file: .nvmrc, cache: npm }
+      - run: npm ci
+      - name: Apply migrations
+        run: npm run db:migrate
+      - name: Unit + integration tests
+        run: npx vitest run
+      - name: Build
+        run: npm run build
+      - name: Install browser
+        run: npx playwright install --with-deps chromium
+      - name: Browser tests
+        run: npx playwright test
+      - name: Upload failure artifacts
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-failures
+          path: |
+            test-results/
+            playwright-report/
+          retention-days: 7
+
+  migrations-nonsuperuser:
+    name: Migrations under a non-superuser owner (PostgreSQL 16)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: leaveby_owner
+          POSTGRES_PASSWORD: ci_owner_pw
+          POSTGRES_DB: leaveby
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U leaveby_owner -d leaveby"
+          --health-interval 2s --health-timeout 3s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version-file: .nvmrc, cache: npm }
+      - run: npm ci
+      - name: Rebuild the schema as a NON-superuser owner and check isolation basics
+        run: npx tsx scripts/nonsuper-migration-check.ts

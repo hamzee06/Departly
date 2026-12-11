@@ -1,0 +1,1462 @@
+{
+ "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.ItineraryResult, Tfl.Api.Presentation.Entities",
+ "journeys": [
+  {
+   "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Journey, Tfl.Api.Presentation.Entities",
+   "startDateTime": "2026-12-10T08:23:00",
+   "duration": 32,
+   "arrivalDateTime": "2026-12-10T08:55:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+     "duration": 13,
+     "instruction": {
+      "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+      "summary": "Walk to Westminster Station",
+      "detailed": "Walk to Westminster Station",
+      "steps": [
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "Downing Street for 96 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "Downing Street",
+        "distance": 96,
+        "cumulativeDistance": 96,
+        "skyDirection": 278,
+        "skyDirectionDescription": "West",
+        "cumulativeTravelTime": 78,
+        "latitude": 51.50326155228,
+        "longitude": -0.12773546247,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 78
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Whitehall/Parliament Street, continue for 129 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "Whitehall/Parliament Street",
+        "distance": 129,
+        "cumulativeDistance": 226,
+        "skyDirection": 355,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 184,
+        "latitude": 51.503185555991,
+        "longitude": -0.12635532441800001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 105
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Parliament Street, continue for 85 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "Parliament Street",
+        "distance": 85,
+        "cumulativeDistance": 312,
+        "skyDirection": 5,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 254,
+        "latitude": 51.502051397883,
+        "longitude": -0.126286574748,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 69
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 8 metres",
+        "turnDirection": "LEFT",
+        "streetName": "",
+        "distance": 8,
+        "cumulativeDistance": 320,
+        "skyDirection": 275,
+        "skyDirectionDescription": "West",
+        "cumulativeTravelTime": 300,
+        "latitude": 51.501288682848994,
+        "longitude": -0.126389899862,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn left",
+        "trackType": "None",
+        "travelTime": 46
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 21 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "",
+        "distance": 21,
+        "cumulativeDistance": 341,
+        "skyDirection": 355,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 318,
+        "latitude": 51.501277855849,
+        "longitude": -0.126275077647,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 17
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Bridge Street, continue for 95 metres",
+        "turnDirection": "LEFT",
+        "streetName": "Bridge Street",
+        "distance": 95,
+        "cumulativeDistance": 437,
+        "skyDirection": 272,
+        "skyDirectionDescription": "West",
+        "cumulativeTravelTime": 475,
+        "latitude": 51.501133379285,
+        "longitude": -0.126237778791,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn left",
+        "trackType": "None",
+        "travelTime": 157
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 11 metres",
+        "turnDirection": "LEFT",
+        "streetName": "",
+        "distance": 11,
+        "cumulativeDistance": 448,
+        "skyDirection": 187,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 495,
+        "latitude": 51.501057826462,
+        "longitude": -0.12488650543999999,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn left",
+        "trackType": "None",
+        "travelTime": 19
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 22 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "",
+        "distance": 22,
+        "cumulativeDistance": 471,
+        "skyDirection": 180,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 513,
+        "latitude": 51.501165435961,
+        "longitude": -0.12486768020200001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 18
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 18 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "",
+        "distance": 18,
+        "cumulativeDistance": 490,
+        "skyDirection": 0,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 608,
+        "latitude": 51.501288716393,
+        "longitude": -0.12470412871400001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 95
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 20 metres",
+        "turnDirection": "SLIGHT_RIGHT",
+        "streetName": "",
+        "distance": 20,
+        "cumulativeDistance": 511,
+        "skyDirection": 25,
+        "skyDirectionDescription": "NorthEast",
+        "cumulativeTravelTime": 695,
+        "latitude": 51.50112695683,
+        "longitude": -0.12471076902,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Take a slight right",
+        "trackType": "None",
+        "travelTime": 86
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Eastbound, continue for 155 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "Eastbound",
+        "distance": 155,
+        "cumulativeDistance": 666,
+        "skyDirection": 93,
+        "skyDirectionDescription": "East",
+        "cumulativeTravelTime": 822,
+        "latitude": 51.501086167685,
+        "longitude": -0.12497179149200001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 126
+       }
+      ]
+     },
+     "departureTime": "2026-12-10T08:23:00",
+     "arrivalTime": "2026-12-10T08:36:00",
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "platformName": "",
+      "icsCode": "99999997",
+      "commonName": "SW1A 2AA",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503539678806995,
+      "lon": -0.12769524477400002
+     },
+     "arrivalPoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUWSM",
+      "platformName": "",
+      "icsCode": "1000266",
+      "individualStopId": "9400ZZLUWSM3",
+      "commonName": "Westminster Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.500839793496,
+      "lon": -0.126999044185
+     },
+     "routeOptions": [
+      {
+       "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "100",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 666,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-10T08:23:00",
+     "scheduledArrivalTime": "2026-12-10T08:36:00"
+    },
+    {
+     "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+     "duration": 12,
+     "instruction": {
+      "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+      "summary": "Jubilee line to Canary Wharf",
+      "detailed": "Jubilee line towards Stratford",
+      "steps": []
+     },
+     "departureTime": "2026-12-10T08:36:00",
+     "arrivalTime": "2026-12-10T08:48:00",
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUWSM",
+      "platformName": "",
+      "icsCode": "1000266",
+      "individualStopId": "9400ZZLUWSM3",
+      "commonName": "Westminster Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.500839793496,
+      "lon": -0.126999044185
+     },
+     "arrivalPoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUCYF",
+      "platformName": "",
+      "icsCode": "1000038",
+      "individualStopId": "9400ZZLUCYF1",
+      "commonName": "Canary Wharf Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503581998902,
+      "lon": -0.018616539193
+     },
+     "routeOptions": [
+      {
+       "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+       "name": "Jubilee",
+       "directions": [
+        "Stratford Underground Station"
+       ],
+       "lineIdentifier": {
+        "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+        "id": "jubilee",
+        "name": "Jubilee",
+        "uri": "/Line/jubilee",
+        "type": "Line",
+        "crowding": {
+         "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+        },
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 78,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-10T08:36:00",
+     "scheduledArrivalTime": "2026-12-10T08:48:00"
+    },
+    {
+     "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+     "duration": 7,
+     "instruction": {
+      "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+      "summary": "Walk to E14 5AB",
+      "detailed": "Walk to E14 5AB",
+      "steps": [
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": " for 99 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "",
+        "distance": 99,
+        "cumulativeDistance": 99,
+        "skyDirection": 180,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 81,
+        "latitude": 51.503588552158995,
+        "longitude": -0.018472162742,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 81
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Jubilee Plaza, continue for 12 metres",
+        "turnDirection": "SLIGHT_RIGHT",
+        "streetName": "Jubilee Plaza",
+        "distance": 12,
+        "cumulativeDistance": 111,
+        "skyDirection": 134,
+        "skyDirectionDescription": "SouthEast",
+        "cumulativeTravelTime": 91,
+        "latitude": 51.503895321289,
+        "longitude": -0.019597190207,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Take a slight right",
+        "trackType": "None",
+        "travelTime": 9
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Reuters Plaza/Cabot Place Mall, continue for 117 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "Reuters Plaza/Cabot Place Mall",
+        "distance": 117,
+        "cumulativeDistance": 229,
+        "skyDirection": 189,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 186,
+        "latitude": 51.503933697074004,
+        "longitude": -0.019739619567000002,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 95
+       }
+      ]
+     },
+     "departureTime": "2026-12-10T08:48:00",
+     "arrivalTime": "2026-12-10T08:55:00",
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUCYF",
+      "platformName": "",
+      "icsCode": "1000038",
+      "individualStopId": "9400ZZLUCYF1",
+      "commonName": "Canary Wharf Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503581998902,
+      "lon": -0.018616539193
+     },
+     "arrivalPoint": {
+      "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+      "commonName": "E14 5AB",
+      "placeType": "StopPoint",
+      "lat": 51.504937220461,
+      "lon": -0.019523195262
+     },
+     "routeOptions": [
+      {
+       "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "100",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 229,
+     "isDisrupted": false,
+     "hasFixedLocations": false,
+     "scheduledDepartureTime": "2026-12-10T08:48:00",
+     "scheduledArrivalTime": "2026-12-10T08:55:00"
+    }
+   ]
+  },
+  {
+   "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Journey, Tfl.Api.Presentation.Entities",
+   "startDateTime": "2026-12-10T08:25:00",
+   "duration": 33,
+   "arrivalDateTime": "2026-12-10T08:58:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+     "duration": 13,
+     "instruction": {
+      "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+      "summary": "Walk to Westminster Station",
+      "detailed": "Walk to Westminster Station",
+      "steps": [
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "Downing Street for 96 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "Downing Street",
+        "distance": 96,
+        "cumulativeDistance": 96,
+        "skyDirection": 278,
+        "skyDirectionDescription": "West",
+        "cumulativeTravelTime": 78,
+        "latitude": 51.50326155228,
+        "longitude": -0.12773546247,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 78
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Whitehall/Parliament Street, continue for 129 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "Whitehall/Parliament Street",
+        "distance": 129,
+        "cumulativeDistance": 226,
+        "skyDirection": 355,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 184,
+        "latitude": 51.503185555991,
+        "longitude": -0.12635532441800001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 105
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Parliament Street, continue for 85 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "Parliament Street",
+        "distance": 85,
+        "cumulativeDistance": 312,
+        "skyDirection": 5,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 254,
+        "latitude": 51.502051397883,
+        "longitude": -0.126286574748,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 69
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 8 metres",
+        "turnDirection": "LEFT",
+        "streetName": "",
+        "distance": 8,
+        "cumulativeDistance": 320,
+        "skyDirection": 275,
+        "skyDirectionDescription": "West",
+        "cumulativeTravelTime": 300,
+        "latitude": 51.501288682848994,
+        "longitude": -0.126389899862,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn left",
+        "trackType": "None",
+        "travelTime": 46
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 21 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "",
+        "distance": 21,
+        "cumulativeDistance": 341,
+        "skyDirection": 355,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 318,
+        "latitude": 51.501277855849,
+        "longitude": -0.126275077647,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 17
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Bridge Street, continue for 95 metres",
+        "turnDirection": "LEFT",
+        "streetName": "Bridge Street",
+        "distance": 95,
+        "cumulativeDistance": 437,
+        "skyDirection": 272,
+        "skyDirectionDescription": "West",
+        "cumulativeTravelTime": 475,
+        "latitude": 51.501133379285,
+        "longitude": -0.126237778791,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn left",
+        "trackType": "None",
+        "travelTime": 157
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 11 metres",
+        "turnDirection": "LEFT",
+        "streetName": "",
+        "distance": 11,
+        "cumulativeDistance": 448,
+        "skyDirection": 187,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 495,
+        "latitude": 51.501057826462,
+        "longitude": -0.12488650543999999,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn left",
+        "trackType": "None",
+        "travelTime": 19
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 22 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "",
+        "distance": 22,
+        "cumulativeDistance": 471,
+        "skyDirection": 180,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 513,
+        "latitude": 51.501165435961,
+        "longitude": -0.12486768020200001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 18
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 18 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "",
+        "distance": 18,
+        "cumulativeDistance": 490,
+        "skyDirection": 0,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 608,
+        "latitude": 51.501288716393,
+        "longitude": -0.12470412871400001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 95
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 20 metres",
+        "turnDirection": "SLIGHT_RIGHT",
+        "streetName": "",
+        "distance": 20,
+        "cumulativeDistance": 511,
+        "skyDirection": 25,
+        "skyDirectionDescription": "NorthEast",
+        "cumulativeTravelTime": 695,
+        "latitude": 51.50112695683,
+        "longitude": -0.12471076902,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Take a slight right",
+        "trackType": "None",
+        "travelTime": 86
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Eastbound, continue for 155 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "Eastbound",
+        "distance": 155,
+        "cumulativeDistance": 666,
+        "skyDirection": 93,
+        "skyDirectionDescription": "East",
+        "cumulativeTravelTime": 822,
+        "latitude": 51.501086167685,
+        "longitude": -0.12497179149200001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 126
+       }
+      ]
+     },
+     "departureTime": "2026-12-10T08:25:00",
+     "arrivalTime": "2026-12-10T08:38:00",
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "platformName": "",
+      "icsCode": "99999997",
+      "commonName": "SW1A 2AA",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503539678806995,
+      "lon": -0.12769524477400002
+     },
+     "arrivalPoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUWSM",
+      "platformName": "",
+      "icsCode": "1000266",
+      "individualStopId": "9400ZZLUWSM3",
+      "commonName": "Westminster Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.500839793496,
+      "lon": -0.126999044185
+     },
+     "routeOptions": [
+      {
+       "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "100",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 666,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-10T08:25:00",
+     "scheduledArrivalTime": "2026-12-10T08:38:00"
+    },
+    {
+     "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+     "duration": 13,
+     "instruction": {
+      "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+      "summary": "Jubilee line to Canary Wharf",
+      "detailed": "Jubilee line towards Stratford",
+      "steps": []
+     },
+     "departureTime": "2026-12-10T08:38:00",
+     "arrivalTime": "2026-12-10T08:51:00",
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUWSM",
+      "platformName": "",
+      "icsCode": "1000266",
+      "individualStopId": "9400ZZLUWSM3",
+      "commonName": "Westminster Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.500839793496,
+      "lon": -0.126999044185
+     },
+     "arrivalPoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUCYF",
+      "platformName": "",
+      "icsCode": "1000038",
+      "individualStopId": "9400ZZLUCYF1",
+      "commonName": "Canary Wharf Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503581998902,
+      "lon": -0.018616539193
+     },
+     "routeOptions": [
+      {
+       "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+       "name": "Jubilee",
+       "directions": [
+        "Stratford Underground Station"
+       ],
+       "lineIdentifier": {
+        "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+        "id": "jubilee",
+        "name": "Jubilee",
+        "uri": "/Line/jubilee",
+        "type": "Line",
+        "crowding": {
+         "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+        },
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 78,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-10T08:38:00",
+     "scheduledArrivalTime": "2026-12-10T08:51:00"
+    },
+    {
+     "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+     "duration": 7,
+     "instruction": {
+      "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+      "summary": "Walk to E14 5AB",
+      "detailed": "Walk to E14 5AB",
+      "steps": [
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": " for 99 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "",
+        "distance": 99,
+        "cumulativeDistance": 99,
+        "skyDirection": 180,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 81,
+        "latitude": 51.503588552158995,
+        "longitude": -0.018472162742,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 81
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Jubilee Plaza, continue for 12 metres",
+        "turnDirection": "SLIGHT_RIGHT",
+        "streetName": "Jubilee Plaza",
+        "distance": 12,
+        "cumulativeDistance": 111,
+        "skyDirection": 134,
+        "skyDirectionDescription": "SouthEast",
+        "cumulativeTravelTime": 91,
+        "latitude": 51.503895321289,
+        "longitude": -0.019597190207,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Take a slight right",
+        "trackType": "None",
+        "travelTime": 9
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Reuters Plaza/Cabot Place Mall, continue for 117 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "Reuters Plaza/Cabot Place Mall",
+        "distance": 117,
+        "cumulativeDistance": 229,
+        "skyDirection": 189,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 186,
+        "latitude": 51.503933697074004,
+        "longitude": -0.019739619567000002,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 95
+       }
+      ]
+     },
+     "departureTime": "2026-12-10T08:51:00",
+     "arrivalTime": "2026-12-10T08:58:00",
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUCYF",
+      "platformName": "",
+      "icsCode": "1000038",
+      "individualStopId": "9400ZZLUCYF1",
+      "commonName": "Canary Wharf Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503581998902,
+      "lon": -0.018616539193
+     },
+     "arrivalPoint": {
+      "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+      "commonName": "E14 5AB",
+      "placeType": "StopPoint",
+      "lat": 51.504937220461,
+      "lon": -0.019523195262
+     },
+     "routeOptions": [
+      {
+       "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "100",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 229,
+     "isDisrupted": false,
+     "hasFixedLocations": false,
+     "scheduledDepartureTime": "2026-12-10T08:51:00",
+     "scheduledArrivalTime": "2026-12-10T08:58:00"
+    }
+   ]
+  },
+  {
+   "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Journey, Tfl.Api.Presentation.Entities",
+   "startDateTime": "2026-12-10T08:27:00",
+   "duration": 33,
+   "arrivalDateTime": "2026-12-10T09:00:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+     "duration": 13,
+     "instruction": {
+      "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+      "summary": "Walk to Westminster Station",
+      "detailed": "Walk to Westminster Station",
+      "steps": [
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "Downing Street for 96 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "Downing Street",
+        "distance": 96,
+        "cumulativeDistance": 96,
+        "skyDirection": 278,
+        "skyDirectionDescription": "West",
+        "cumulativeTravelTime": 78,
+        "latitude": 51.50326155228,
+        "longitude": -0.12773546247,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 78
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Whitehall/Parliament Street, continue for 129 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "Whitehall/Parliament Street",
+        "distance": 129,
+        "cumulativeDistance": 226,
+        "skyDirection": 355,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 184,
+        "latitude": 51.503185555991,
+        "longitude": -0.12635532441800001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 105
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Parliament Street, continue for 85 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "Parliament Street",
+        "distance": 85,
+        "cumulativeDistance": 312,
+        "skyDirection": 5,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 254,
+        "latitude": 51.502051397883,
+        "longitude": -0.126286574748,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 69
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 8 metres",
+        "turnDirection": "LEFT",
+        "streetName": "",
+        "distance": 8,
+        "cumulativeDistance": 320,
+        "skyDirection": 275,
+        "skyDirectionDescription": "West",
+        "cumulativeTravelTime": 300,
+        "latitude": 51.501288682848994,
+        "longitude": -0.126389899862,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn left",
+        "trackType": "None",
+        "travelTime": 46
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 21 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "",
+        "distance": 21,
+        "cumulativeDistance": 341,
+        "skyDirection": 355,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 318,
+        "latitude": 51.501277855849,
+        "longitude": -0.126275077647,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 17
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Bridge Street, continue for 95 metres",
+        "turnDirection": "LEFT",
+        "streetName": "Bridge Street",
+        "distance": 95,
+        "cumulativeDistance": 437,
+        "skyDirection": 272,
+        "skyDirectionDescription": "West",
+        "cumulativeTravelTime": 475,
+        "latitude": 51.501133379285,
+        "longitude": -0.126237778791,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn left",
+        "trackType": "None",
+        "travelTime": 157
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 11 metres",
+        "turnDirection": "LEFT",
+        "streetName": "",
+        "distance": 11,
+        "cumulativeDistance": 448,
+        "skyDirection": 187,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 495,
+        "latitude": 51.501057826462,
+        "longitude": -0.12488650543999999,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn left",
+        "trackType": "None",
+        "travelTime": 19
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 22 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "",
+        "distance": 22,
+        "cumulativeDistance": 471,
+        "skyDirection": 180,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 513,
+        "latitude": 51.501165435961,
+        "longitude": -0.12486768020200001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 18
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 18 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "",
+        "distance": 18,
+        "cumulativeDistance": 490,
+        "skyDirection": 0,
+        "skyDirectionDescription": "North",
+        "cumulativeTravelTime": 608,
+        "latitude": 51.501288716393,
+        "longitude": -0.12470412871400001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 95
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "for 20 metres",
+        "turnDirection": "SLIGHT_RIGHT",
+        "streetName": "",
+        "distance": 20,
+        "cumulativeDistance": 511,
+        "skyDirection": 25,
+        "skyDirectionDescription": "NorthEast",
+        "cumulativeTravelTime": 695,
+        "latitude": 51.50112695683,
+        "longitude": -0.12471076902,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Take a slight right",
+        "trackType": "None",
+        "travelTime": 86
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Eastbound, continue for 155 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "Eastbound",
+        "distance": 155,
+        "cumulativeDistance": 666,
+        "skyDirection": 93,
+        "skyDirectionDescription": "East",
+        "cumulativeTravelTime": 822,
+        "latitude": 51.501086167685,
+        "longitude": -0.12497179149200001,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 126
+       }
+      ]
+     },
+     "departureTime": "2026-12-10T08:27:00",
+     "arrivalTime": "2026-12-10T08:40:00",
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "platformName": "",
+      "icsCode": "99999997",
+      "commonName": "SW1A 2AA",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503539678806995,
+      "lon": -0.12769524477400002
+     },
+     "arrivalPoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUWSM",
+      "platformName": "",
+      "icsCode": "1000266",
+      "individualStopId": "9400ZZLUWSM3",
+      "commonName": "Westminster Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.500839793496,
+      "lon": -0.126999044185
+     },
+     "routeOptions": [
+      {
+       "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "100",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 666,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-10T08:27:00",
+     "scheduledArrivalTime": "2026-12-10T08:40:00"
+    },
+    {
+     "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+     "duration": 13,
+     "instruction": {
+      "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+      "summary": "Jubilee line to Canary Wharf",
+      "detailed": "Jubilee line towards Stratford",
+      "steps": []
+     },
+     "departureTime": "2026-12-10T08:40:00",
+     "arrivalTime": "2026-12-10T08:53:00",
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUWSM",
+      "platformName": "",
+      "icsCode": "1000266",
+      "individualStopId": "9400ZZLUWSM3",
+      "commonName": "Westminster Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.500839793496,
+      "lon": -0.126999044185
+     },
+     "arrivalPoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUCYF",
+      "platformName": "",
+      "icsCode": "1000038",
+      "individualStopId": "9400ZZLUCYF1",
+      "commonName": "Canary Wharf Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503581998902,
+      "lon": -0.018616539193
+     },
+     "routeOptions": [
+      {
+       "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+       "name": "Jubilee",
+       "directions": [
+        "Stratford Underground Station"
+       ],
+       "lineIdentifier": {
+        "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+        "id": "jubilee",
+        "name": "Jubilee",
+        "uri": "/Line/jubilee",
+        "type": "Line",
+        "crowding": {
+         "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+        },
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 78,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-10T08:40:00",
+     "scheduledArrivalTime": "2026-12-10T08:53:00"
+    },
+    {
+     "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+     "duration": 7,
+     "instruction": {
+      "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+      "summary": "Walk to E14 5AB",
+      "detailed": "Walk to E14 5AB",
+      "steps": [
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": " for 99 metres",
+        "turnDirection": "STRAIGHT",
+        "streetName": "",
+        "distance": 99,
+        "cumulativeDistance": 99,
+        "skyDirection": 180,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 81,
+        "latitude": 51.503588552158995,
+        "longitude": -0.018472162742,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Continue along ",
+        "trackType": "None",
+        "travelTime": 81
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Jubilee Plaza, continue for 12 metres",
+        "turnDirection": "SLIGHT_RIGHT",
+        "streetName": "Jubilee Plaza",
+        "distance": 12,
+        "cumulativeDistance": 111,
+        "skyDirection": 134,
+        "skyDirectionDescription": "SouthEast",
+        "cumulativeTravelTime": 91,
+        "latitude": 51.503895321289,
+        "longitude": -0.019597190207,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Take a slight right",
+        "trackType": "None",
+        "travelTime": 9
+       },
+       {
+        "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+        "description": "on to Reuters Plaza/Cabot Place Mall, continue for 117 metres",
+        "turnDirection": "RIGHT",
+        "streetName": "Reuters Plaza/Cabot Place Mall",
+        "distance": 117,
+        "cumulativeDistance": 229,
+        "skyDirection": 189,
+        "skyDirectionDescription": "South",
+        "cumulativeTravelTime": 186,
+        "latitude": 51.503933697074004,
+        "longitude": -0.019739619567000002,
+        "pathAttribute": {
+         "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+        },
+        "descriptionHeading": "Turn right",
+        "trackType": "None",
+        "travelTime": 95
+       }
+      ]
+     },
+     "departureTime": "2026-12-10T08:53:00",
+     "arrivalTime": "2026-12-10T09:00:00",
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "naptanId": "940GZZLUCYF",
+      "platformName": "",
+      "icsCode": "1000038",
+      "individualStopId": "9400ZZLUCYF1",
+      "commonName": "Canary Wharf Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503581998902,
+      "lon": -0.018616539193
+     },
+     "arrivalPoint": {
+      "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+      "commonName": "E14 5AB",
+      "placeType": "StopPoint",
+      "lat": 51.504937220461,
+      "lon": -0.019523195262
+     },
+     "routeOptions": [
+      {
+       "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "100",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 229,
+     "isDisrupted": false,
+     "hasFixedLocations": false,
+     "scheduledDepartureTime": "2026-12-10T08:53:00",
+     "scheduledArrivalTime": "2026-12-10T09:00:00"
+    }
+   ]
+  }
+ ],
+ "recommendedMaxAgeMinutes": 5,
+ "searchCriteria": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.SearchCriteria, Tfl.Api.Presentation.Entities",
+  "dateTime": "2026-12-10T09:00:00",
+  "dateTimeType": "Arriving",
+  "timeAdjustments": {
+   "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustments, Tfl.Api.Presentation.Entities",
+   "earliest": {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustment, Tfl.Api.Presentation.Entities",
+    "date": "20261210",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/sw1a2aa/to/e145ab?timeIs=arriving&time=0300&mode=tube,elizabeth-line,bus,dlr,overground,national-rail,walking&date=20261210"
+   },
+   "earlier": {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustment, Tfl.Api.Presentation.Entities",
+    "date": "20261210",
+    "time": "0854",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/sw1a2aa/to/e145ab?timeIs=arriving&time=0854&mode=tube,elizabeth-line,bus,dlr,overground,national-rail,walking&date=20261210"
+   },
+   "later": {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustment, Tfl.Api.Presentation.Entities",
+    "date": "20261210",
+    "time": "0915",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/sw1a2aa/to/e145ab?timeIs=arriving&time=0915&mode=tube,elizabeth-line,bus,dlr,overground,national-rail,walking&date=20261210"
+   },
+   "latest": {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustment, Tfl.Api.Presentation.Entities",
+    "date": "20261211",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/sw1a2aa/to/e145ab?timeIs=arriving&time=0300&mode=tube,elizabeth-line,bus,dlr,overground,national-rail,walking&date=20261211"
+   }
+  }
+ },
+ "journeyVector": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.JourneyVector, Tfl.Api.Presentation.Entities",
+  "from": "SW1A2AA",
+  "to": "E145AB",
+  "via": "",
+  "uri": "/journey/journeyresults/sw1a2aa/to/e145ab?timeis=arriving&time=0900&mode=tube,elizabeth-line,bus,dlr,overground,national-rail,walking"
+ }
+}
