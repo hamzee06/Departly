@@ -118,8 +118,8 @@ test.describe.serial("Phase 4: commute intelligence journey", () => {
     await expect(page.getByText(/Saved\./)).toBeVisible();
     await consent.uncheck(); // turn it back off so this test never calls the live planner
     await page.getByRole("button", { name: "Save" }).click();
-    await expect(page.getByText(/Saved\./)).toBeVisible();
-    expect((await owner.query("SELECT kind FROM consents WHERE user_id=$1 AND kind LIKE 'tfl_journey%' ORDER BY accepted_at", [employeeId])).rows.map((r) => r.kind))
+    // the first "Saved." message may still be on screen, so wait for the withdrawal itself
+    await expect.poll(async () => (await owner.query("SELECT kind FROM consents WHERE user_id=$1 AND kind LIKE 'tfl_journey%' ORDER BY accepted_at", [employeeId])).rows.map((r) => r.kind), { timeout: 10_000 })
       .toEqual(["tfl_journey_planner_postcodes", "tfl_journey_planner_postcodes_withdrawn"]);
 
     await page.goto("/app");
