@@ -184,9 +184,21 @@ test.describe.serial("integrations: API keys, webhooks, platform analytics", () 
       await page.getByRole("button", { name: "Add webhook" }).click();
       await expect(page.getByRole("alert").filter({ hasText: msg }), url).toBeVisible();
     }
-    await page.getByLabel("Endpoint URL (https)").fill("https://hooks.example.com/leaveby");
-    await page.getByLabel("Description (optional)").fill("HR system");
+    // React 19 resets the form once the previous action settles; make sure our values are in before submitting
+    await expect(page.getByRole("button", { name: "Add webhook" })).toBeEnabled();
+    await expect(async () => {
+      await page.getByLabel("Endpoint URL (https)").fill("https://hooks.example.com/leaveby");
+      await page.getByLabel("Description (optional)").fill("HR system");
+      await expect(page.getByLabel("Endpoint URL (https)")).toHaveValue("https://hooks.example.com/leaveby");
+    }).toPass({ timeout: 10_000 });
     await page.getByRole("button", { name: "Add webhook" }).click();
+    // surface the real reason if the add is refused, instead of timing out on the secret
+    const shown = await page.getByTestId("secret").first().waitFor({ timeout: 15_000 }).then(() => true, () => false);
+    if (!shown) {
+      const texts = await page.locator("p.alert-error").allInnerTexts();
+      const url = await page.getByLabel("Endpoint URL (https)").inputValue();
+      throw new Error(`Add webhook did not show a secret. Error text on page: ${JSON.stringify(texts)}; URL field now: ${JSON.stringify(url)}`);
+    }
     const secret = (await page.getByTestId("secret").first().innerText()).trim();
     expect(secret).toMatch(/^whsec_/);
     await page.reload();
